@@ -1,0 +1,4 @@
+Contact: mailto:ungi@ungikim.me
+Expires: 2028-01-02T12:49:55.803Z
+Preferred-Languages: en, ko, ja
+Canonical: https://ungikim.me/.well-known/security.txt

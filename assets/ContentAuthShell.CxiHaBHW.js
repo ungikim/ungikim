@@ -1,0 +1,1 @@
+import{t}from"./AuthShell.BO8BFQyN.js";import{t as e}from"./jsx-runtime.DnhVv19e.js";var n=e();function r({authRequired:e,children:r,returnTo:i,title:a}){return n.jsx(t,{authRequired:e,returnTo:i,serviceName:a,children:r})}export{r as default};
